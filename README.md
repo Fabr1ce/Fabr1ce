@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:050505,50:10251D,100:00FF9C&text=BUILDING%20INTELLIGENCE&fontColor=FFFFFF&fontSize=25&fontAlign=50&fontAlignY=42&desc=DEPLOYING%20REAL-WORLD%20IMPACT&descSize=9&descAlign=50&descAlignY=60" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:050505,50:10251D,100:00FF9C&text=BUILDING%20INTELLIGENCE&fontColor=FFFFFF&fontSize=25&fontAlign=50&fontAlignY=42&desc=DEPLOYING%20REAL-WORLD%20IMPACT&descSize=15&descAlign=50&descAlignY=60" />
 </p>
 
 <h2 align="center">Hey, I'm Fabrice 👋</h2>
